@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Login - NGCST 2025</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/navigation.css" />
+  </head>
+  <body>
+    <!-- Responsive Navbar -->
+    <nav class="navbar">
+      <div class="container nav-wrapper">
+        <div class="logo">
+          <img src="assets/logo.png" alt="TPGIT Logo" class="logo-img" />
+          <a href="index.html">NGCST 2025</a>
+        </div>
+        <button
+          class="nav-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links-list"
+        >
+          <span class="hamburger"></span>
+        </button>
+        <ul class="nav-links" id="nav-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </nav>
+    <main class="form-page-main">
+      <section class="form-section">
+        <h2>Admin Login</h2>
+        <p>Please enter your credentials to access the dashboard.</p>
+        <form id="adminLoginForm">
+          <div class="form-group">
+            <label for="email">Admin Email</label>
+            <input type="email" id="email" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              autocomplete="current-password"
+              required
+            />
+          </div>
+          <button type="submit" class="btn" style="width: 100%">Login</button>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h4>About NGCST 2025</h4>
+          <p>
+            The premier international conference on next-generation
+            communication systems and technologies, hosted by TPGIT, Vellore.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <ul>
+            <li>
+              <a href="http://www.tpgit.edu.in" target="_blank"
+                >www.tpgit.edu.in</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 NGCST | TPGIT, Vellore</p>
+      </div>
+    </footer>
+    <script src="js/admin.js"></script>
+    <script src="js/nav.js"></script>
+  </body>
+</html>

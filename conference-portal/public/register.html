@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - NGCST 2025</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/navigation.css" />
+  </head>
+  <body>
+    <!-- Responsive Navbar -->
+    <nav class="navbar">
+      <div class="container nav-wrapper">
+        <div class="logo">
+          <img src="assets/logo.png" alt="TPGIT Logo" class="logo-img" />
+          <a href="index.html">NGCST 2025</a>
+        </div>
+        <button
+          class="nav-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links-list"
+        >
+          <span class="hamburger"></span>
+        </button>
+        <ul class="nav-links" id="nav-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <main class="form-page-main">
+      <section class="form-section">
+        <h2>Conference Registration</h2>
+        <p>
+          Create your account to register for the conference and submit papers.
+        </p>
+        <form id="registerForm" enctype="multipart/form-data">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              autocomplete="name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="password">Create a Password</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              autocomplete="new-password"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="designation">Designation</label>
+            <input type="text" id="designation" name="designation" required />
+          </div>
+          <div class="form-group">
+            <label for="department">Department</label>
+            <input type="text" id="department" name="department" required />
+          </div>
+          <div class="form-group">
+            <label for="address">Address for Communication</label>
+            <input type="text" id="address" name="address" required />
+          </div>
+          <div class="form-group">
+            <label for="mobile">Mobile Number</label>
+            <input
+              type="tel"
+              id="mobile"
+              name="mobile"
+              autocomplete="tel"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="accommodation">Accommodation needed?</label>
+            <select id="accommodation" name="accommodation" required>
+              <option value="">Select</option>
+              <option value="Yes">Yes</option>
+              <option value="No">No</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="category">Category</label>
+            <select id="category" name="category" required>
+              <option value="">Select</option>
+              <option value="Institutions/Polytechnics">
+                Institutions/Polytechnics
+              </option>
+              <option value="Faculty and Research Scholars">
+                Faculty and Research Scholars
+              </option>
+              <option value="Delegates from Industry">
+                Delegates from Industry
+              </option>
+              <option value="Overseas Delegates">Overseas Delegates</option>
+            </select>
+          </div>
+          <div
+            id="feeDisplay"
+            style="margin: 0.5rem 0; font-weight: bold; color: #003366"
+          >
+            Registration Fee: ₹0
+          </div>
+          <div class="form-group">
+            <label for="payment">Payment Details (Upload DD/Receipt):</label>
+            <input
+              type="file"
+              id="paymentProof"
+              name="paymentProof"
+              accept="application/pdf,image/*"
+              required
+            />
+          </div>
+          <button type="submit" class="btn" style="width: 100%">
+            Register
+          </button>
+        </form>
+        <p>Already registered? <a href="login.html">Login here</a>.</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h4>About NGCST 2025</h4>
+          <p>
+            The premier international conference on next-generation
+            communication systems and technologies, hosted by TPGIT, Vellore.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <ul>
+            <li>
+              <a href="http://www.tpgit.edu.in" target="_blank"
+                >www.tpgit.edu.in</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 NGCST | TPGIT, Vellore</p>
+      </div>
+    </footer>
+    <script src="js/register.js"></script>
+    <script src="js/nav.js"></script>
+  </body>
+</html>

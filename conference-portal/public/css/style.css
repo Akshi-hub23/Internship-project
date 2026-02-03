@@ -1,0 +1,631 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/* Keyframe Animations for Hero Section */
+@keyframes fadeIn-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes button-breath {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+  }
+}
+
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+body {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  background: #f8f9fa;
+  color: #003366;
+  line-height: 1.6;
+  /* Add padding-top to prevent content from being hidden behind the fixed navbar */
+  padding-top: var(--nav-height, 70px);
+}
+nav {
+  background: #003366;
+  color: #fff;
+  padding: 0.5rem 0;
+}
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.logo {
+  font-weight: bold;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+}
+.logo-img {
+  height: 40px; /* Adjust size as needed */
+  margin-right: 10px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+nav ul li a:hover {
+  color: #800000; /* A warmer, more vibrant accent color */
+}
+.hero {
+  /* Updated Hero Section Styles */
+  /* Use the image from Unsplash with a semi-transparent overlay */
+  background-image: linear-gradient(rgba(0, 20, 40, 0.7), rgba(0, 20, 40, 0.7)),
+    url("https://images.unsplash.com/photo-1451187580459-43490279c0fa");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+  position: relative;
+  overflow: hidden;
+  /* Adjust height as needed, or use min-height */
+  min-height: 60vh;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  animation: fadeIn-up 0.8s ease-out forwards;
+}
+.hero .subtitle {
+  font-size: 1.3rem;
+  color: #e0e0e0;
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+  animation: fadeIn-up 0.8s ease-out 0.2s forwards;
+  opacity: 0; /* Start hidden for animation */
+}
+.hero .btn {
+  animation: fadeIn-up 0.8s ease-out 0.4s forwards;
+  opacity: 0; /* Start hidden for animation */
+}
+.hero-btn {
+  font-size: 1.1rem;
+  padding: 0.8rem 2rem;
+  animation: button-breath 2.5s ease-in-out infinite 2s; /* Start after 2s */
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+}
+.hero-btns {
+  margin-top: 1.5rem;
+}
+#countdown {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  color: #fff;
+  animation: fadeIn-up 0.8s ease-out 0.6s forwards;
+  opacity: 0; /* Start hidden for animation */
+}
+.countdown-item {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  min-width: 60px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.countdown-item:hover,
+.countdown-item:active {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+.countdown-item span {
+  font-size: 2rem;
+  font-weight: bold;
+  display: block;
+}
+.countdown-item div {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.btn {
+  background: #007bff; /* A professional, vibrant blue */
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0 0.5rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.btn:hover,
+.btn:active {
+  background-color: #0056b3; /* A darker, richer blue for hover */
+  transform: translateY(-3px);
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+main {
+  min-height: 60vh;
+}
+/* New style for vertically centering form pages */
+.form-page-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  padding: 2rem 1rem;
+}
+.about {
+  background: #fff;
+  margin: 0 auto 3rem auto; /* Centered with bottom margin */
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  max-width: 900px;
+  /* Offset for the fixed navbar when scrolling to an anchor */
+  scroll-margin-top: var(--nav-height, 70px);
+}
+.about:first-of-type {
+  margin-top: 3rem; /* Add top margin to the first section as well */
+}
+.about h2 {
+  font-size: 2rem;
+  color: var(--primary-color, #003366);
+  border-bottom: 3px solid var(--accent-color, #00aaff);
+  padding-bottom: 0.5rem;
+  margin-bottom: 2rem;
+}
+.about .section-intro {
+  font-size: 1.15rem;
+  color: #333;
+  margin-bottom: 2rem;
+}
+.about h3 {
+  font-size: 1.4rem;
+  color: var(--primary-color, #003366);
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+.about ul {
+  list-style-type: "✓ "; /* Add checkmarks to lists for a cleaner look */
+  padding-left: 1.5rem;
+}
+.about ul li {
+  margin-bottom: 0.75rem;
+  padding-left: 0.5rem;
+}
+.timeline {
+  list-style: none;
+  padding-left: 0;
+}
+.timeline li {
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed #eee;
+}
+.dashboard-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+.summary-card {
+  background-color: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-left: 5px solid var(--primary-color, #003366);
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+.summary-card h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: #555;
+  font-weight: 500;
+}
+.summary-card p {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--primary-color, #003366);
+}
+.table-container {
+  margin-top: 2.5rem;
+}
+.table-search {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+.table-wrapper {
+  overflow-x: auto; /* Allows horizontal scrolling on small screens if needed */
+}
+.dashboard-section {
+  background: #fff;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  max-width: 1100px; /* Widen dashboard for tables */
+}
+.form-section {
+  background: #fff;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  max-width: 500px;
+  width: 100%;
+  animation: fadeIn-up 0.6s ease-out;
+}
+.form-section h2,
+.dashboard-section h2 {
+  color: #003366;
+  text-align: center;
+  margin-top: 0;
+}
+.form-section p {
+  text-align: center;
+  margin-top: -1rem;
+  margin-bottom: 2rem;
+  color: #555;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+}
+.form-group {
+  margin-bottom: 1.25rem;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+select,
+input[type="file"] {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--primary-color, #003366);
+  box-shadow: 0 0 0 3px rgba(0, 85, 164, 0.2);
+}
+form label {
+  font-weight: 500;
+  color: #333;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+}
+table th,
+table td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  vertical-align: middle;
+}
+table th {
+  background: #e9ecef;
+  color: var(--primary-color, #003366);
+  font-weight: 600;
+  border-top: 1px solid #ddd;
+  border-bottom-width: 2px;
+  border-bottom-color: #c8cdd3;
+}
+table td {
+  background: #fff;
+}
+table tr:nth-child(even) td {
+  background: #f8f9fa; /* Zebra-striping for better readability */
+}
+table tbody tr:hover td,
+table tbody tr:active td {
+  background-color: #f1f3f5;
+  cursor: pointer;
+}
+.btn-approve {
+  background-color: #28a745; /* Green */
+}
+.btn-approve:hover,
+.btn-approve:active {
+  background-color: #218838; /* Darker Green */
+}
+.btn-reject {
+  background-color: #dc3545; /* Red */
+}
+.btn-reject:hover,
+.btn-reject:active {
+  background-color: #c82333; /* Darker Red */
+}
+.btn-edit {
+  background-color: #ffc107; /* Yellow */
+  color: #212529;
+}
+.btn-edit:hover,
+.btn-edit:active {
+  background-color: #e0a800;
+  color: #212529;
+}
+
+@media (min-width: 701px) {
+  .table-wrapper table .btn {
+    white-space: nowrap;
+  }
+}
+table .btn {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.9rem;
+}
+
+.status-locked {
+  color: #6c757d;
+  font-style: italic;
+  cursor: not-allowed;
+}
+
+/* --- Modal Styles --- */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+.modal-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+}
+.modal-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+/* --- Footer Styles --- */
+.site-footer {
+  background-color: var(--primary-color, #003366);
+  color: #fff;
+  padding: 2.5rem 0 0 0;
+  margin-top: 3rem;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+.footer-col h4 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  position: relative;
+  padding-bottom: 0.5rem;
+  color: #fff;
+}
+.footer-col h4::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background-color: var(--accent-color, #00aaff);
+  height: 2px;
+  width: 50px;
+}
+.footer-col p {
+  color: #ccc;
+}
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.footer-col ul li a:hover,
+.footer-col ul li a:active {
+  color: #fff;
+}
+.footer-bottom {
+  background-color: rgba(0, 0, 0, 0.2);
+  padding: 1rem 0;
+  margin-top: 2rem;
+  text-align: center;
+}
+@media (max-width: 700px) {
+  .container,
+  .about,
+  .form-section,
+  .dashboard-section {
+    max-width: 98vw;
+    padding: 1rem;
+  }
+  nav ul {
+    gap: 0.7rem;
+  }
+  .hero {
+    padding: 2rem 0.5rem 1.5rem 0.5rem;
+  }
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  #countdown {
+    gap: 0.5rem;
+  }
+  .countdown-item {
+    padding: 0.5rem;
+    min-width: 50px;
+  }
+  .countdown-item span {
+    font-size: 1.5rem;
+  }
+  .fee-card {
+    min-width: 140px; /* Allow two cards side-by-side on mobile */
+    padding: 1rem;
+  }
+  .table-wrapper {
+    overflow-x: hidden; /* Disable horizontal scroll when in card view */
+  }
+  /* Responsive Tables */
+  table,
+  thead,
+  tbody,
+  th,
+  td,
+  tr {
+    display: block;
+  }
+  table thead {
+    display: none; /* Hide table headers, they will be in data-label */
+  }
+  table tr {
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  table td {
+    border: none;
+    border-bottom: 1px solid #eee;
+    position: relative;
+    padding-left: 50%;
+    text-align: right;
+  }
+  table td:before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    width: 45%;
+    padding-right: 10px;
+    white-space: nowrap;
+    text-align: left;
+    font-weight: bold;
+  }
+}
+
+/* Registration Fee Cards */
+.fee-cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+.fee-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex; /* Ensures the link takes up the card's space */
+}
+
+.fee-card {
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+  max-width: 250px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.fee-card-link:hover .fee-card,
+.fee-card-link:active .fee-card {
+  background-color: #ffffff;
+  border-color: var(--accent-color, #00aaff);
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.fee-card h4 {
+  font-size: 1.25rem;
+  color: var(--primary-color, #003366);
+  margin-top: 0;
+  /* Ensure consistent height for titles */
+  min-height: 40px;
+}
+
+.fee-card .fee-amount {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--secondary-color, #0055a4);
+  margin: 0.5rem 0;
+}
+
+.fee-card .fee-desc {
+  font-size: 0.9rem;
+  color: #666;
+  min-height: 50px;
+  margin-bottom: 0; /* Remove bottom margin */
+  flex-grow: 1; /* Allow this element to grow and fill space */
+}
+
+.fee-card .btn {
+  width: 100%;
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
+}

@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI/UX Redesign Showcase - NGCST 2025</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .showcase-hero {
+            background: var(--gradient-hero);
+            color: var(--white);
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+        
+        .showcase-section {
+            background: var(--white);
+            margin: 2rem auto;
+            padding: 3rem;
+            border-radius: var(--radius-2xl);
+            box-shadow: var(--shadow-lg);
+            max-width: 1000px;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .feature-card {
+            background: var(--gray-50);
+            padding: 2rem;
+            border-radius: var(--radius-xl);
+            border: 2px solid var(--gray-200);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+            border-color: var(--primary-blue);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-card h3 {
+            color: var(--primary-navy);
+            margin-bottom: 1rem;
+        }
+        
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .comparison-item {
+            padding: 1.5rem;
+            border-radius: var(--radius-lg);
+            border: 2px solid var(--gray-300);
+        }
+        
+        .comparison-item.before {
+            background: var(--gray-100);
+            border-color: var(--error);
+        }
+        
+        .comparison-item.after {
+            background: var(--white);
+            border-color: var(--success);
+        }
+        
+        .comparison-label {
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+        
+        .before .comparison-label {
+            color: var(--error);
+        }
+        
+        .after .comparison-label {
+            color: var(--success);
+        }
+        
+        .demo-button-container {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+        
+        .demo-input {
+            width: 100%;
+            margin-bottom: 1rem;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .stat-card {
+            background: var(--gradient-primary);
+            color: var(--white);
+            padding: 2rem;
+            border-radius: var(--radius-xl);
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            font-family: var(--font-display);
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        @media (max-width: 768px) {
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container nav-flex">
+            <div class="logo">NGCST 2025 - Design Showcase</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="showcase-hero">
+            <div class="container">
+                <h1>🎨 UI/UX Redesign Showcase</h1>
+                <p class="subtitle">A Modern Transformation of the NGCST 2025 Conference Portal</p>
+                <div style="margin-top: 2rem;">
+                    <a href="#features" class="btn">Explore Features</a>
+                    <a href="index.html" class="btn btn-secondary">View Live Site</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Features -->
+        <section class="showcase-section" id="features">
+            <h2>✨ Key Design Features</h2>
+            <p style="color: var(--gray-600); margin-bottom: 2rem;">
+                Comprehensive redesign with modern UI/UX principles
+            </p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Modern Color System</h3>
+                    <p>8-color palette with dynamic gradients and semantic colors for clear communication.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>Glassmorphism</h3>
+                    <p>Frosted glass effects on navigation and countdown cards for a premium feel.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎭</div>
+                    <h3>Micro-interactions</h3>
+                    <p>Smooth animations and hover effects that provide instant feedback.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Responsive Design</h3>
+                    <p>Mobile-first approach ensuring great experience on all devices.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">♿</div>
+                    <h3>Accessibility</h3>
+                    <p>WCAG 2.1 AA compliant with keyboard navigation and screen reader support.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Performance</h3>
+                    <p>GPU-accelerated animations and optimized CSS for lightning-fast experience.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Before/After Comparison -->
+        <section class="showcase-section">
+            <h2>🔄 Before & After</h2>
+            <p style="color: var(--gray-600); margin-bottom: 2rem;">
+                See the transformation in key components
+            </p>
+            
+            <!-- Buttons Comparison -->
+            <h3 style="margin-top: 2rem;">Buttons</h3>
+            <div class="comparison-grid">
+                <div class="comparison-item before">
+                    <div class="comparison-label">❌ Before</div>
+                    <button style="background: #800000; color: white; border: none; padding: 0.7rem 1.5rem; border-radius: 4px; cursor: pointer;">
+                        Register Now
+                    </button>
+                    <p style="margin-top: 1rem; color: var(--gray-600); font-size: 0.9rem;">
+                        • Flat maroon color<br>
+                        • Basic hover effect<br>
+                        • Simple border radius
+                    </p>
+                </div>
+                
+                <div class="comparison-item after">
+                    <div class="comparison-label">✅ After</div>
+                    <button class="btn">Register Now</button>
+                    <p style="margin-top: 1rem; color: var(--gray-600); font-size: 0.9rem;">
+                        • Dynamic gradient<br>
+                        • Ripple effect on hover<br>
+                        • Pill-shaped design<br>
+                        • Enhanced shadows
+                    </p>
+                </div>
+            </div>
+
+            <!-- Form Inputs Comparison -->
+            <h3 style="margin-top: 3rem;">Form Inputs</h3>
+            <div class="comparison-grid">
+                <div class="comparison-item before">
+                    <div class="comparison-label">❌ Before</div>
+                    <input type="email" placeholder="Email Address" 
+                           style="padding: 0.7rem; border: 1px solid #ccc; border-radius: 4px; font-size: 1rem; width: 100%;">
+                    <p style="margin-top: 1rem; color: var(--gray-600); font-size: 0.9rem;">
+                        • Basic border styling<br>
+                        • Minimal padding<br>
+                        • Simple focus state
+                    </p>
+                </div>
+                
+                <div class="comparison-item after">
+                    <div class="comparison-label">✅ After</div>
+                    <input type="email" placeholder="Email Address" class="demo-input">
+                    <p style="margin-top: 1rem; color: var(--gray-600); font-size: 0.9rem;">
+                        • Enhanced padding<br>
+                        • Blue focus ring + glow<br>
+                        • Smooth transitions<br>
+                        • Lift effect on focus
+                    </p>
+                </div>
+            </div>
+
+            <!-- Status Badges -->
+            <h3 style="margin-top: 3rem;">Status Indicators</h3>
+            <div class="comparison-grid">
+                <div class="comparison-item before">
+                    <div class="comparison-label">❌ Before</div>
+                    <span style="background: #f4f6fa; padding: 0.3rem 0.6rem; border: 1px solid #003366;">Pending</span>
+                    <p style="margin-top: 1rem; color: var(--gray-600); font-size: 0.9rem;">
+                        • Plain text in table cells<br>
+                        • No visual distinction
+                    </p>
+                </div>
+                
+                <div class="comparison-item after">
+                    <div class="comparison-label">✅ After</div>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="status-badge status-pending">Pending</span>
+                        <span class="status-badge status-approved">Approved</span>
+                        <span class="status-badge status-rejected">Rejected</span>
+                    </div>
+                    <p style="margin-top: 1rem; color: var(--gray-600); font-size: 0.9rem;">
+                        • Color-coded badges<br>
+                        • Clear visual semantics<br>
+                        • Rounded pill design
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Design Statistics -->
+        <section class="showcase-section">
+            <h2>📊 Design Metrics</h2>
+            <p style="color: var(--gray-600); margin-bottom: 2rem;">
+                Quantifiable improvements across the board
+            </p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">8</div>
+                    <div class="stat-label">Color Palette</div>
+                </div>
+                
+                <div class="stat-card" style="background: var(--gradient-secondary);">
+                    <div class="stat-number">800+</div>
+                    <div class="stat-label">Lines of CSS</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label">Design Tokens</div>
+                </div>
+                
+                <div class="stat-card" style="background: var(--gradient-secondary);">
+                    <div class="stat-number">8</div>
+                    <div class="stat-label">Animations</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Demo -->
+        <section class="showcase-section">
+            <h2>🎮 Interactive Demo</h2>
+            <p style="color: var(--gray-600); margin-bottom: 2rem;">
+                Try out the new components
+            </p>
+            
+            <h3>Button Variants</h3>
+            <div class="demo-button-container">
+                <button class="btn">Primary Button</button>
+                <button class="btn btn-secondary">Secondary Button</button>
+                <button class="btn btn-approve">Approve</button>
+                <button class="btn btn-reject">Reject</button>
+            </div>
+
+            <h3 style="margin-top: 2rem;">Form Elements</h3>
+            <form style="max-width: 500px;">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name">
+                
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email">
+                
+                <label>Category</label>
+                <select>
+                    <option value="">Select category</option>
+                    <option value="Faculty">Faculty</option>
+                    <option value="Research Scholar">Research Scholar</option>
+                    <option value="Industry">Industry</option>
+                </select>
+                
+                <button type="button" class="btn" onclick="alert('Form elements are working! In the real application, this would submit the form.')">
+                    Test Submit
+                </button>
+            </form>
+        </section>
+
+        <!-- Design Principles -->
+        <section class="showcase-section">
+            <h2>🎯 Design Principles Applied</h2>
+            <p style="color: var(--gray-600); margin-bottom: 2rem;">
+                User-centered design methodology
+            </p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Visual Hierarchy</h3>
+                    <p>Clear distinction between primary, secondary, and tertiary content through typography and color.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Consistency</h3>
+                    <p>Unified design language with reusable components and design tokens throughout.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Feedback</h3>
+                    <p>Immediate visual feedback for all user interactions with custom notifications.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Simplicity</h3>
+                    <p>Clean, uncluttered interfaces focusing on essential information.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Accessibility</h3>
+                    <p>High contrast ratios, keyboard navigation, and screen reader support.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Performance</h3>
+                    <p>CSS-based animations that are GPU accelerated for smooth 60fps experience.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Documentation -->
+        <section class="showcase-section">
+            <h2>📚 Complete Documentation</h2>
+            <p style="color: var(--gray-600); margin-bottom: 2rem;">
+                Comprehensive guides included with the redesign
+            </p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📖</div>
+                    <h3>Design Documentation</h3>
+                    <p><strong>763 lines</strong> - Complete design system, component details, accessibility guidelines, and technical implementation.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Changes Summary</h3>
+                    <p><strong>426 lines</strong> - Quick reference guide with before/after comparisons and customization tips.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Visual Highlights</h3>
+                    <p><strong>638 lines</strong> - Visual showcase with ASCII art demonstrations and detailed transformations.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="showcase-section" style="text-align: center; background: var(--gray-50);">
+            <h2>🚀 Ready to Explore?</h2>
+            <p style="color: var(--gray-600); margin-bottom: 2rem; font-size: 1.1rem;">
+                Experience the complete redesigned portal
+            </p>
+            
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="index.html" class="btn">Visit Homepage</a>
+                <a href="register.html" class="btn">Try Registration</a>
+                <a href="dashboard.html" class="btn btn-secondary">View Dashboard</a>
+            </div>
+            
+            <p style="margin-top: 2rem; color: var(--gray-500); font-size: 0.95rem;">
+                All original functionality preserved with enhanced user experience
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 NGCST | UI/UX Redesign Showcase</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>

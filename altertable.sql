@@ -1,0 +1,6 @@
+ALTER TABLE users
+ADD COLUMN address VARCHAR(255),
+ADD COLUMN mobile VARCHAR(20),
+ADD COLUMN accommodation ENUM('Yes', 'No'),
+ADD COLUMN category VARCHAR(100),
+ADD COLUMN paymentProof VARCHAR(255);
